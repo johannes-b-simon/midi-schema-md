@@ -1,0 +1,1 @@
+Reads MIDI event paths from env vars, infers NDJSON field types line by line, and prints a Markdown summary table.
